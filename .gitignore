@@ -1,0 +1,8 @@
+.metadata
+.classpath
+.project
+.settings/
+bin/
+*.class
+.env
+src/exercise1/
